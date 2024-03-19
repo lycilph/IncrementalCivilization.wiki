@@ -8,3 +8,8 @@ Information and links
   * https://github.com/lepoco/wpfui/blob/main/src/Wpf.Ui.Gallery/Views/Windows/MainWindow.xaml.cs (github for above)
 * https://www.youtube.com/watch?v=mlmyFXJy8gQ (UI for the app)
 * https://color.adobe.com/da/explore - N I S H I K I G O - Furniture Design Award 2014
+
+Parts
+* Resources - Shown in a column on the left
+* Buildings - Shown in a column on the right
+* Research - A new page is show
