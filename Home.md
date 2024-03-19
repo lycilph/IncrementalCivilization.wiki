@@ -2,10 +2,9 @@ Welcome to the Incremental Civilization wiki!
 
 Information and links
 
-// INFO: https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/
-// INFO: https://www.youtube.com/watch?v=wFzmBZpjuAo (about dependency injection / inversion of control)
-// INFO: https://wpfui.lepo.co/index.html (UI for win 11)
-// - INFO: https://github.com/lepoco/wpfui/blob/main/src/Wpf.Ui.Gallery/Views/Windows/MainWindow.xaml.cs (github for above)
-// INFO: https://www.youtube.com/watch?v=mlmyFXJy8gQ (UI for the app)
-
-// INFO: https://color.adobe.com/da/explore - N I S H I K I G O - Furniture Design Award 2014
+* https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/
+* https://www.youtube.com/watch?v=wFzmBZpjuAo (about dependency injection / inversion of control)
+* https://wpfui.lepo.co/index.html (UI for win 11)
+  * https://github.com/lepoco/wpfui/blob/main/src/Wpf.Ui.Gallery/Views/Windows/MainWindow.xaml.cs (github for above)
+* https://www.youtube.com/watch?v=mlmyFXJy8gQ (UI for the app)
+* https://color.adobe.com/da/explore - N I S H I K I G O - Furniture Design Award 2014
