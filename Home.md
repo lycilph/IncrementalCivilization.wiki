@@ -10,7 +10,7 @@ Information and links
 * https://color.adobe.com/da/explore - N I S H I K I G O - Furniture Design Award 2014
 
 Tools:
-* Figma
+* [Figma](https://www.figma.com/files/drafts?fuid=1352913371962686646)
 * Diagrams.net
 
 Parts
