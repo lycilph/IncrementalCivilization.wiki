@@ -11,7 +11,7 @@ Information and links
 
 Tools:
 * [Figma](https://www.figma.com/files/drafts?fuid=1352913371962686646)
-* Diagrams.net
+* Draw.io (desktop)
 
 Parts
 * Resources - Shown in a column on the left
