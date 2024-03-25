@@ -11,6 +11,7 @@ Information and links
 
 Tools:
 * [Figma](https://www.figma.com/files/drafts?fuid=1352913371962686646)
+* [LucidChart](https://lucid.app/documents#/documents?folder_id=home)
 * Draw.io (desktop)
 
 Parts
