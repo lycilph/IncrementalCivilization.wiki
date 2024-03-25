@@ -13,6 +13,7 @@ Tools:
 * [Figma](https://www.figma.com/files/drafts?fuid=1352913371962686646)
 * [LucidChart](https://lucid.app/documents#/documents?folder_id=home)
 * Draw.io (desktop)
+* Snoop - WPF (desktop)
 
 Parts
 * Resources - Shown in a column on the left
