@@ -18,4 +18,10 @@ Tools:
 Parts
 * Resources - Shown in a column on the left
 * Buildings - Shown in a column on the right
+* Jobs - Show beneath buildings on the home screen
 * Research - A new page is show
+
+Progress is handled by events, that is triggered when certain conditions are met.
+Progress
+* Effect: What it does
+* Trigger: a function that returns true when conditions are met (can be generalized into a list of composable triggers: such as a resource trigger, research trigger, etc.)
