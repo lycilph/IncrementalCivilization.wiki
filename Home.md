@@ -15,6 +15,13 @@ Tools:
 * Draw.io (desktop)
 * Snoop - WPF (desktop)
 
+Views are organized in this heirarchy:
+* Shell
+  * Screens
+    * Pages
+* Items
+* Shared
+
 Parts
 * Resources - Shown in a column on the left
 * Buildings - Shown in a column on the right
